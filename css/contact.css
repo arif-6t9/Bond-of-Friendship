@@ -1,0 +1,253 @@
+.contact-hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #edf5ff, #ffffff);
+}
+
+.section-label {
+    color: #2475d0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.contact-hero h1 {
+    font-size: clamp(38px, 6vw, 58px);
+    color: #102b4e;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.contact-hero p {
+    max-width: 620px;
+    margin: auto;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.contact-section {
+    padding: 90px 20px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    font-size: 35px;
+    color: #102b4e;
+    margin: 18px 0;
+}
+
+.info-description {
+    color: #718096;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #e4edf7;
+    border-radius: 14px;
+    background: white;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px rgba(25, 75, 130, 0.07);
+}
+
+.info-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf5ff;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.info-card h3 {
+    color: #17375e;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.info-card p {
+    color: #718096;
+    font-size: 14px;
+}
+
+.contact-form-box {
+    padding: 38px;
+    background: white;
+    border: 1px solid #e3edf8;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(25, 75, 130, 0.06);
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    color: #102b4e;
+    font-size: 30px;
+    margin: 13px 0;
+}
+
+.form-heading p {
+    color: #718096;
+    line-height: 1.7;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #17375e;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dce7f3;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #17375e;
+    background: #fbfdff;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2475d0;
+    box-shadow: 0 0 0 3px rgba(36, 117, 208, 0.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #2475d0;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #155ba8;
+    transform: translateY(-2px);
+}
+
+.submit-btn span {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+.form-note {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #94a3b8;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#formStatus {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#formStatus.error {
+    color: #c0392b;
+}
+
+#formStatus.success {
+    color: #16834a;
+}
+
+.contact-cta {
+    padding: 75px 20px;
+    text-align: center;
+    background: #f1f7ff;
+}
+
+.contact-cta h2 {
+    color: #102b4e;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-cta p {
+    color: #718096;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.contact-cta-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #2475d0;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.contact-cta-btn:hover {
+    background: #155ba8;
+}
+
+@media (max-width: 800px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .contact-form-box {
+        padding: 25px 18px;
+    }
+
+    .contact-info h2 {
+        font-size: 29px;
+    }
+
+    .contact-cta h2 {
+        font-size: 26px;
+    }
+
+}

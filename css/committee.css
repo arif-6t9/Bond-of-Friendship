@@ -1,0 +1,94 @@
+.committee-hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #eef6ff, #ffffff);
+}
+
+.section-label {
+    color: #2475d0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.committee-hero h1 {
+    font-size: clamp(35px, 6vw, 58px);
+    color: #102b4e;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.committee-hero p {
+    max-width: 620px;
+    margin: auto;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.committee-section {
+    padding: 85px 20px;
+    min-height: 450px;
+}
+
+.committee-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.committee-heading h2 {
+    font-size: 32px;
+    color: #102b4e;
+    margin: 15px 0;
+}
+
+.committee-heading p {
+    color: #718096;
+}
+
+.committee-empty {
+    max-width: 650px;
+    margin: auto;
+    padding: 55px 25px;
+    text-align: center;
+    background: #f8fbff;
+    border: 1px solid #e1ecf8;
+    border-radius: 18px;
+}
+
+.committee-empty .empty-icon {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.committee-empty h3 {
+    color: #17375e;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.committee-empty p {
+    color: #718096;
+    line-height: 1.8;
+}
+
+.footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #102b4e;
+    color: white;
+}
+
+.footer h3 {
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #c5d7eb;
+    margin: 8px 0;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 25px !important;
+}

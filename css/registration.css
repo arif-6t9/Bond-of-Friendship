@@ -1,0 +1,233 @@
+.registration-hero {
+    padding: 75px 0;
+    text-align: center;
+    background: linear-gradient(120deg,#f4f7ff,#eaf1ff);
+}
+
+.registration-hero span {
+    color: #1757d5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.registration-hero h1 {
+    font-family: 'Playfair Display',serif;
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.registration-hero h1 strong {
+    color: #1757d5;
+}
+
+.registration-hero p {
+    color: #526078;
+    font-size: 14px;
+}
+
+.registration-wrapper {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+#registrationForm {
+    background: white;
+    padding: 45px;
+    border: 1px solid #e7edf5;
+    border-radius: 16px;
+    box-shadow: 0 15px 55px rgba(20,60,120,.06);
+}
+
+.form-heading {
+    margin: 35px 0 25px;
+}
+
+.form-heading:first-child {
+    margin-top: 0;
+}
+
+.form-heading span {
+    color: #1757d5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.form-heading h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.form-heading p {
+    color: #8490a4;
+    font-size: 12px;
+}
+
+.photo-upload {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    background: #f7f9fd;
+    border-radius: 12px;
+}
+
+.photo-preview {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #e5edff;
+    display: grid;
+    place-items: center;
+    color: #1757d5;
+    font-weight: 800;
+    font-size: 25px;
+    overflow: hidden;
+}
+
+.photo-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#profilePhoto {
+    display: none;
+}
+
+.upload-button {
+    display: inline-block;
+    background: #1757d5;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.photo-upload p {
+    color: #8a96aa;
+    font-size: 10px;
+    margin-top: 9px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.field.full {
+    grid-column: 1/-1;
+}
+
+.field label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #253958;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e1e7f0;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #253958;
+    font-family: inherit;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #1757d5;
+    box-shadow: 0 0 0 3px rgba(23,87,213,.08);
+}
+
+.field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.terms-box {
+    margin: 30px 0;
+    padding: 18px;
+    background: #f5f8ff;
+    border-radius: 9px;
+}
+
+.terms-label {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    color: #526078;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.terms-label input {
+    margin-top: 4px;
+    accent-color: #1757d5;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 8px;
+    background: #1757d5;
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.submit-button:hover {
+    background: #1044ad;
+}
+
+.form-notice {
+    text-align: center;
+    font-size: 11px;
+    color: #8a96aa;
+    margin-top: 18px;
+}
+
+@media(max-width:600px) {
+
+    .registration-hero h1 {
+        font-size: 36px;
+    }
+
+    #registrationForm {
+        padding: 25px 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .photo-upload {
+        padding: 15px;
+    }
+}

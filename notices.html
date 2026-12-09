@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notice Board | BOND OF FRIENDSHIP</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/notices.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            BOND <span>OF FRIENDSHIP</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="members.html">Members</a>
+            <a href="committee.html">Committee</a>
+            <a href="notices.html" class="active">Notices</a>
+            <a href="registration.html">Join Us</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="notice-hero">
+
+        <div class="container">
+
+            <span class="section-label">OFFICIAL UPDATES</span>
+
+            <h1>Notice Board</h1>
+
+            <p>
+                Stay informed with the latest announcements,
+                important notices and organizational updates.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOTICE BOARD -->
+
+    <section class="notice-section">
+
+        <div class="container">
+
+            <div class="notice-header">
+
+                <div>
+                    <span class="section-label">INFORMATION CENTER</span>
+                    <h2>Latest Notices</h2>
+                    <p>Official announcements from our organization.</p>
+                </div>
+
+                <div class="notice-count">
+                    <span id="noticeCount">0</span>
+                    <small>Published Notices</small>
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="notice-toolbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="noticeSearch"
+                        placeholder="Search notices..."
+                    >
+                </div>
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="General">General</option>
+                    <option value="Meeting">Meeting</option>
+                    <option value="Event">Event</option>
+                    <option value="Important">Important</option>
+                </select>
+
+            </div>
+
+
+            <!-- NOTICE LIST -->
+
+            <div id="noticeContainer"></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        <h3>BOND OF FRIENDSHIP</h3>
+
+        <p>Friends Forever, United Together.</p>
+
+        <p class="copyright">
+            © <span id="year"></span> BOND OF FRIENDSHIP.
+            All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/notices.js"></script>
+
+<script src="js/language.js"></script>
+
+</body>
+</html>

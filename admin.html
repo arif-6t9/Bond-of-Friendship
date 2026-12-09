@@ -1,0 +1,218 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | BOND OF FRIENDSHIP</title><link rel="stylesheet" href="css/admin.css"><style>
+.admin-login {
+max-width:420px;
+margin:100px auto;
+padding:35px;
+background:white;
+border-radius:18px;
+box-shadow:0 10px 40px rgba(0,0,0,.08);
+}
+
+.admin-login input {
+width:100%;
+padding:14px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+.admin-login button,
+.action-btn {
+padding:12px 20px;
+border:0;
+border-radius:8px;
+cursor:pointer;
+background:#1769e0;
+color:white;
+font-weight:600;
+}
+
+.admin-login button {
+width:100%;
+margin-top:12px;
+}
+
+.logout-btn {
+background:#dc3545;
+color:white;
+border:0;
+padding:10px 16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.application-card,
+.deposit-card,
+.transaction-card {
+background:white;
+padding:22px;
+margin:18px 0;
+border-radius:14px;
+border:1px solid #e5eaf2;
+}
+
+.application-card h3,
+.deposit-card h3 {
+margin-bottom:12px;
+}
+
+.application-card p,
+.deposit-card p,
+.transaction-card p {
+margin:7px 0;
+overflow-wrap:anywhere;
+}
+
+.application-actions {
+display:flex;
+gap:10px;
+margin-top:18px;
+}
+
+.approve-btn {
+background:#198754;
+}
+
+.reject-btn {
+background:#dc3545;
+}
+
+#adminDashboard {
+display:none;
+}
+
+#loginError {
+color:#dc3545;
+margin-top:12px;
+}
+
+#applicationList,
+#depositRequestList,
+#transactionList {
+margin-top:20px;
+}
+
+.section-anchor {
+scroll-margin-top:90px;
+}
+
+@media(max-width:600px) {
+.application-actions {
+flex-wrap:wrap;
+}
+}
+</style></head><body><!-- ADMIN LOGIN --><section class="admin-login" id="loginSection"><h2>BOND OF FRIENDSHIP</h2>
+<p>Administrator Login</p><form id="loginForm"><input type="email" id="adminEmail"
+placeholder="Admin Email" required>
+
+<input type="password" id="adminPassword"
+placeholder="Password" required>
+
+<button type="submit" id="loginButton">
+Login to Dashboard
+</button><p id="loginError"></p></form>
+</section><!-- ADMIN DASHBOARD --><div id="adminDashboard"><div class="admin-layout"><!-- SIDEBAR --><aside class="sidebar" id="sidebar"><div class="brand">
+<div class="brand-icon">B</div><div>
+<h2>BOND</h2>
+<span>ADMIN PANEL</span>
+</div>
+</div><div class="sidebar-label">MAIN MENU</div><nav class="sidebar-nav"><a href="#dashboard">▦ Dashboard</a>
+<a href="#applications">▤ Applications</a>
+<a href="#members">♙ Members</a>
+<a href="#depositRequests">৳ Deposit Requests</a>
+<a href="#transactions">▤ Deposit Ledger</a>
+
+</nav><div class="sidebar-bottom"><div class="admin-profile">
+<div class="profile-avatar">A</div><div>
+<h4>Administrator</h4>
+<p id="adminEmailDisplay"></p>
+</div>
+</div><button class="logout-btn" id="logoutButton">
+Logout
+</button><a href="index.html" class="back-website">
+← Visit Website
+</a></div></aside><!-- MAIN CONTENT --><main class="main-content"><header class="topbar"><button class="menu-toggle" id="menuToggle">☰</button>
+
+<div class="topbar-title">
+<h2>Dashboard</h2>
+<p>Organization Control Center</p>
+</div><div class="topbar-right">
+<span class="system-status">
+<i></i> Connected
+</span>
+</div></header><section class="dashboard-content section-anchor" id="dashboard"><!-- OVERVIEW --><div class="section-title">
+<div>
+<span>OVERVIEW</span>
+<h2>Organization Statistics</h2>
+</div>
+</div><div class="stats-grid"><div class="stat-card">
+<div class="stat-top">
+<span>Total Applications</span>
+</div>
+<h2 id="totalApplications">0</h2>
+<p>All applications</p>
+</div><div class="stat-card">
+<div class="stat-top">
+<span>Pending Applications</span>
+</div>
+<h2 id="pendingApplications">0</h2>
+<p>Awaiting review</p>
+</div><div class="stat-card">
+<div class="stat-top">
+<span>Approved Members</span>
+</div>
+<h2 id="totalMembers">0</h2>
+<p>Approved membership records</p>
+</div><div class="stat-card">
+<div class="stat-top">
+<span>Total Approved Fund</span>
+</div>
+<h2 id="totalFund">৳0</h2>
+<p>Approved deposits only</p>
+</div><div class="stat-card">
+<div class="stat-top">
+<span>Pending Deposits</span>
+</div>
+<h2 id="pendingDeposits">0</h2>
+<p>Awaiting admin approval</p>
+</div></div><!-- APPLICATION MANAGEMENT --><div class="data-panel section-anchor" id="applications"><div class="panel-heading">
+<div>
+<span>MEMBERSHIP MANAGEMENT</span>
+<h2>Membership Applications</h2>
+</div>
+</div><div id="applicationList">
+<p>Loading applications...</p>
+</div></div><!-- MEMBER MANAGEMENT --><div class="data-panel section-anchor" id="members"><div class="panel-heading">
+<div>
+<span>MEMBERSHIP</span>
+<h2>Approved Members</h2>
+</div>
+</div><div id="memberList">
+<p>Loading members...</p>
+</div></div><!-- DEPOSIT REQUEST MANAGEMENT --><div class="data-panel section-anchor" id="depositRequests"><div class="panel-heading">
+<div>
+<span>FINANCIAL MANAGEMENT</span>
+<h2>Deposit Requests</h2>
+</div>
+</div><p>
+Members' submitted deposit requests will appear here.
+Admin approval is required before adding money to the fund.
+</p><div id="depositRequestList">
+<p>Deposit requests will load here.</p>
+</div></div><!-- DEPOSIT LEDGER --><div class="data-panel section-anchor" id="transactions"><div class="panel-heading">
+<div>
+<span>FINANCIAL RECORDS</span>
+<h2>Approved Deposit Ledger</h2>
+</div>
+</div><p>
+This ledger will show approved deposit transactions.
+Each deposit will have its own record.
+</p><div id="transactionList">
+<p>Approved transactions will load here.</p>
+</div></div><!-- FOOTER --><footer class="dashboard-footer"><p>BOND OF FRIENDSHIP · Administration</p>
+<span>Secure Admin Dashboard</span></footer></section></main></div>
+</div><script type="module" src="js/admin.js"></script></body>
+</html>

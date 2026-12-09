@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Login | BOND OF FRIENDSHIP</title>
+
+    <link rel="stylesheet" href="css/member-login.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">B</span>
+            <span>
+                BOND OF FRIENDSHIP
+                <small>TOGETHER WE GROW</small>
+            </span>
+        </a>
+
+        <a href="index.html" class="back-link">Home</a>
+    </header>
+
+    <main class="login-container">
+
+        <section class="login-card">
+
+            <div class="logo-circle">B</div>
+
+            <p class="eyebrow">MEMBER PORTAL</p>
+
+            <h1>Welcome Back</h1>
+
+            <p class="subtitle">
+                Access your personal member dashboard.
+            </p>
+
+            <div class="form-tabs">
+                <button type="button" class="tab active" id="loginTab">
+                    Login
+                </button>
+
+                <button type="button" class="tab" id="registerTab">
+                    Create Account
+                </button>
+            </div>
+
+            <!-- Login Form -->
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="submit-btn" id="loginButton">
+                    Login to Account
+                </button>
+
+            </form>
+
+            <!-- Registration Form -->
+
+            <form id="registerForm" hidden>
+
+                <label>Registered Email Address</label>
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Enter your application email"
+                    required
+                >
+
+                <label>Create Password</label>
+                <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Minimum 8 characters"
+                    minlength="8"
+                    required
+                >
+
+                <label>Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm your password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" class="submit-btn" id="registerButton">
+                    Create Member Account
+                </button>
+
+            </form>
+
+            <div id="formMessage" class="message" aria-live="polite"></div>
+
+            <div class="security-note">
+                <span>🔒</span>
+                Secure Member Access
+            </div>
+
+        </section>
+
+        <p class="footer-text">
+            © BOND OF FRIENDSHIP · Member Portal
+        </p>
+
+    </main>
+
+    <script type="module" src="js/member-login.js"></script>
+
+</body>
+</html>

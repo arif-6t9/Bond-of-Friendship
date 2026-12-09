@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firebase Connection Test</title>
+</head>
+<body>
+
+  <h2>BOND OF FRIENDSHIP</h2>
+  <p id="status">Connecting to Firebase...</p>
+
+  <script type="module">
+    import { app, auth, db } from "./js/firebase.js";
+
+    document.getElementById("status").textContent =
+      "Firebase SDK Loaded Successfully!";
+
+    console.log("Firebase App:", app);
+    console.log("Firebase Auth:", auth);
+    console.log("Firestore:", db);
+  </script>
+
+</body>
+</html>

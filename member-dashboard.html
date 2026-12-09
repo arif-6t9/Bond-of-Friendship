@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Dashboard | BOND OF FRIENDSHIP</title>
+<link rel="stylesheet" href="css/member-dashboard.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">B</span><span>BOND OF FRIENDSHIP<small>MEMBER PORTAL</small></span></a>
+  <nav><a href="member-dashboard.html" class="active">Dashboard</a><a href="member-directory.html">Members</a><a href="notices.html">Notices</a></nav>
+  <button id="logoutButton" class="logout">Logout</button>
+</header>
+<main class="container">
+  <section class="welcome">
+    <div><span class="eyebrow">MEMBER AREA</span><h1>Welcome, <span id="memberName">Member</span></h1><p>Your membership and contribution overview.</p></div>
+    <div class="id-pill">PERSONAL ID <strong id="memberId">—</strong></div>
+  </section>
+  <section class="stats">
+    <article><span>YOUR APPROVED DEPOSITS</span><strong id="myTotal">৳0</strong></article>
+    <article><span>YOUR REQUESTS</span><strong id="myRequestCount">0</strong></article>
+    <article><span>COMMUNITY FUND</span><strong id="communityFund">৳0</strong></article>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><span class="eyebrow">CONTRIBUTION</span><h2>Submit Deposit Request</h2><p>Admin approval is required before a deposit is counted.</p></div></div>
+    <form id="depositForm" class="deposit-form">
+      <label>Amount (BDT)<input type="number" id="depositAmount" min="1" step="1" required placeholder="Enter amount in taka"></label>
+      <label>Note (optional)<textarea id="depositNote" maxlength="300" placeholder="Payment reference or note"></textarea></label>
+      <button id="depositButton" type="submit">Submit Request</button>
+    </form>
+    <p id="formMessage" class="message" aria-live="polite"></p>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><span class="eyebrow">YOUR RECORDS</span><h2>Deposit Request History</h2></div></div>
+    <div class="table-wrap"><table><thead><tr><th>DATE</th><th>AMOUNT</th><th>STATUS</th><th>NOTE</th></tr></thead><tbody id="requestRows"><tr><td colspan="4">Loading...</td></tr></tbody></table></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><span class="eyebrow">COMMUNITY TRANSPARENCY</span><h2>Recent Approved Deposits</h2><p>Visible to signed-in members.</p></div><a href="member-directory.html">View directory →</a></div>
+    <div class="table-wrap"><table><thead><tr><th>MEMBER ID</th><th>MEMBER</th><th>AMOUNT</th><th>DATE</th></tr></thead><tbody id="communityRows"><tr><td colspan="4">Loading...</td></tr></tbody></table></div>
+  </section>
+  <p id="pageError" class="message error"></p>
+</main>
+<footer>© BOND OF FRIENDSHIP · Member Community</footer>
+<script type="module" src="js/member-dashboard.js"></script>
+</body></html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | BOND OF FRIENDSHIP</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            BOND <span>OF FRIENDSHIP</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="members.html">Members</a>
+            <a href="committee.html">Committee</a>
+            <a href="notices.html">Notices</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="registration.html">Join Us</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="contact-hero">
+
+        <div class="container">
+
+            <span class="section-label">GET IN TOUCH</span>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Have a question or want to connect with us?
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section">
+
+        <div class="container">
+
+            <div class="contact-grid">
+
+                <!-- LEFT SIDE -->
+
+                <div class="contact-info">
+
+                    <span class="section-label">
+                        CONTACT INFORMATION
+                    </span>
+
+                    <h2>Let's Start a Conversation</h2>
+
+                    <p class="info-description">
+                        For organizational inquiries, membership
+                        questions and other information, use our
+                        contact form.
+                    </p>
+
+
+                    <div class="info-card">
+
+                        <div class="info-icon">✉</div>
+
+                        <div>
+                            <h3>Email Address</h3>
+                            <p>Coming Soon</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <div class="info-icon">☎</div>
+
+                        <div>
+                            <h3>Phone Number</h3>
+                            <p>Coming Soon</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <div class="info-icon">📍</div>
+
+                        <div>
+                            <h3>Office Address</h3>
+                            <p>Coming Soon</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <div class="info-icon">🌐</div>
+
+                        <div>
+                            <h3>Social Media</h3>
+                            <p>Coming Soon</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE FORM -->
+
+                <div class="contact-form-box">
+
+                    <div class="form-heading">
+
+                        <span class="section-label">
+                            SEND US A MESSAGE
+                        </span>
+
+                        <h2>Write to Us</h2>
+
+                        <p>
+                            Fill in the details below to prepare
+                            your message.
+                        </p>
+
+                    </div>
+
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+
+                            <label for="name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter your full name"
+                                required
+                                maxlength="80"
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter your email"
+                                required
+                                maxlength="120"
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="subject">Subject</label>
+
+                            <input
+                                type="text"
+                                id="subject"
+                                placeholder="Enter message subject"
+                                required
+                                maxlength="120"
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message</label>
+
+                            <textarea
+                                id="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required
+                                maxlength="2000"
+                            ></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="submit-btn">
+                            Prepare Message
+                            <span>→</span>
+                        </button>
+
+
+                        <p class="form-note">
+                            Message delivery will be enabled
+                            after backend integration.
+                        </p>
+
+                        <div id="formStatus" role="status"></div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOTTOM CTA -->
+
+    <section class="contact-cta">
+
+        <div class="container">
+
+            <h2>Become Part of Our Community</h2>
+
+            <p>
+                Friendship becomes stronger when we stay connected.
+            </p>
+
+            <a href="registration.html" class="contact-cta-btn">
+                Become a Member →
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        <h3>BOND OF FRIENDSHIP</h3>
+
+        <p>Friends Forever, United Together.</p>
+
+        <p class="copyright">
+            © <span id="year"></span> BOND OF FRIENDSHIP.
+            All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/contact.js"></script>
+
+<script src="js/language.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Directory | BOND OF FRIENDSHIP</title>
+
+    <link rel="stylesheet" href="css/member-directory.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="index.html" class="brand">
+            <span class="brand-logo">B</span>
+            <span>
+                BOND OF FRIENDSHIP
+                <small>TOGETHER WE GROW</small>
+            </span>
+        </a>
+
+        <nav>
+            <a href="member-dashboard.html">Dashboard</a>
+            <a href="member-directory.html" class="active">Members</a>
+            <a href="notices.html">Notices</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+            <div>
+                <span class="eyebrow">OUR COMMUNITY</span>
+                <h1>Member Directory</h1>
+                <p>এক নজরে আমাদের সকল সদস্যের তথ্য ও জমার হিসাব।</p>
+            </div>
+        </section>
+
+        <!-- Financial Overview -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span class="stat-label">TOTAL MEMBERS</span>
+                <h2 id="totalMembers">—</h2>
+                <p>সর্বমোট সদস্য</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">TOTAL FUND</span>
+                <h2 id="totalFund">৳ —</h2>
+                <p>সর্বমোট অনুমোদিত জমা</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">ACTIVE DEPOSITORS</span>
+                <h2 id="activeDepositors">—</h2>
+                <p>জমা রয়েছে এমন সদস্য</p>
+            </div>
+
+        </section>
+
+        <!-- Search -->
+        <section class="directory-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>All Members</h2>
+                    <p>সদস্যের নাম অথবা ID দিয়ে খুঁজুন।</p>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="memberSearch"
+                    placeholder="Search by name or Member ID..."
+                >
+            </div>
+
+            <!-- Member Cards -->
+            <div class="member-grid" id="memberGrid">
+
+                <div class="loading-state">
+                    সদস্যদের তথ্য লোড হচ্ছে...
+                </div>
+
+            </div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                কোনো সদস্য পাওয়া যায়নি।
+            </p>
+
+        </section>
+
+        <!-- Transaction History -->
+        <section class="history-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Deposits</h2>
+                    <p>সদস্যদের সর্বশেষ অনুমোদিত জমার তালিকা।</p>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>MEMBER ID</th>
+                            <th>MEMBER NAME</th>
+                            <th>AMOUNT</th>
+                            <th>DATE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="depositHistory">
+
+                        <tr>
+                            <td colspan="4" class="loading-state">
+                                জমার তথ্য লোড হচ্ছে...
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <div id="pageMessage" class="page-message"></div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© BOND OF FRIENDSHIP · Member Community</p>
+    </footer>
+
+    <script type="module" src="js/member-directory.js"></script>
+
+</body>
+</html>

@@ -32,13 +32,41 @@ function addText(parent, label, value) {
   p.textContent = `${label}: ${value ?? "Not provided"}`;
   parent.appendChild(p);
 }
-
 async function verifyAdmin(user) {
-  const snap = await getDoc(doc(db, "admins", user.uid));
-  if (!snap.exists() || snap.data().role !== "admin" || snap.data().active !== true) {
-    throw new Error("You are not an authorized administrator.");
+  console.log("ADMIN UID:", user.uid);
+  console.log("FIREBASE PROJECT:", db.app.options.projectId);
+
+  const adminRef = doc(db, "admins", user.uid);
+  const snap = await getDoc(adminRef);
+
+  console.log("ADMIN DOCUMENT EXISTS:", snap.exists());
+
+  if (!snap.exists()) {
+    throw new Error(
+      "Admin document not found. UID: " + user.uid
+    );
   }
+
+  const data = snap.data();
+
+  console.log("ADMIN DOCUMENT DATA:", data);
+  console.log("ROLE:", data.role);
+  console.log("ACTIVE:", data.active);
+  console.log("ACTIVE TYPE:", typeof data.active);
+
+  if (data.role !== "admin") {
+    throw new Error("Incorrect admin role: " + data.role);
+  }
+
+  if (data.active !== true) {
+    throw new Error(
+      "Admin is inactive. Active value: " + data.active
+    );
+  }
+
   currentAdmin = user;
+}
+
 }
 
 loginForm.addEventListener("submit", async e => {
